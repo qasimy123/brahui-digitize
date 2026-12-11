@@ -57,7 +57,7 @@ What I think is worth your time here:
 - Speech data is mostly read and broadcast speech. Expect worse results on conversation, phone audio and dialects
   far from Kalat and Quetta.
 
-This is a snapshot of finished work and is not maintained. Corrections from Brahui speakers are welcome as issues.
+This is a solo, best-effort project under active development as compute allows. Corrections from Brahui speakers are welcome as issues.
 
 ## What is here
 

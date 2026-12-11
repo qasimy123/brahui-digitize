@@ -33,7 +33,7 @@ lookup-agent teacher 72%. My own target for the project was 95% with no human an
 Three limitations apply to everything below. Human validation is one native speaker, a member of my family, who did
 two blind listening tests and one informal review; nothing else was checked by a person who speaks Brahui. All other
 evaluation is automatic metrics and LLM judges, and the judge is the same model family as the translation
-teacher. This is a snapshot of finished work, with no promise of support.
+teacher. This report covers the October–November 2026 release; follow-up models are in progress on a best-effort basis with no guarantee of ongoing support.
 
 ## Why Brahui, and what existed before
 
